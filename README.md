@@ -2,8 +2,6 @@
 
 Welcome to the **AI Travel Itinerary Planner**, a modular multi-agent system built with Streamlit, LangGraph, and Ollama. This application leverages multiple AI agents to generate personalized travel itineraries and provide additional travel-related insights based on user preferences. The system is designed for modularity, with agents split into individual scripts for maintainability and scalability.
 
-- **Repository**: [https://github.com/vikrambhat2/MultiAgents-with-Langgraph-TravelItineraryPlanner](https://github.com/vikrambhat2/MultiAgents-with-Langgraph-TravelItineraryPlanner)
-
 
 ## Overview
 
@@ -50,33 +48,6 @@ MultiAgents-with-CrewAI-TravelItineraryPlanner/
 - Ollama installed and running locally with the `llama3.2` model (`ollama pull llama3.2`).
 - A Google Serper API key.
 
-### Installation
-1. Clone the repository:
-   ```
-   git clone https://github.com/vikrambhat2/MultiAgents-with-Langgraph-TravelItineraryPlanner.git
-   cd MultiAgents-with-Langgraph-TravelItineraryPlanner
-   ```
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Set up environment variables:
-   - Create a `.env` file in the root directory.
-   - Add your `SERPER_API_KEY`:
-     ```
-     SERPER_API_KEY=your_api_key_here
-     ```
-4. Start Ollama locally (if not already running):
-   ```bash
-   ollama serve
-   ```
-
-### Running the Application
-1. Launch the Streamlit app:
-   ```bash
-   streamlit run travel_agent.py
-   ```
-2. Open your browser and navigate to the provided URL (e.g., `http://localhost:8501`).
 
 ## Usage
 - Enter your travel preferences (destination, month, duration, etc.) in the form.
@@ -95,5 +66,3 @@ This project is open-source. See the [LICENSE](LICENSE) file for details (if app
 - Built with Streamlit, LangGraph, LangChain, and Ollama.
 - Thanks to the open-source community for tools and libraries!
 
-## Contact
-For questions or support, reach out to me on LinkedIn: [Vikram Bhat](https://www.linkedin.com/in/vikrambhat249/) or open an issue in the repository.
